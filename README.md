@@ -13,7 +13,7 @@ This project focuses on analyzing a dataset of popular YouTube Music tracks to u
 ---
 
 ## Dataset
-- Source: Public YouTube Music dataset
+- Source: Kaggle 
 - Records include:  
   Title, Artist/Channel Name, Category, Duration (seconds), and additional metadata.
 
